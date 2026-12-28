@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.15"
+  version: "1.0.16"
 
 package:
   name: eventcv
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/eventcv/eventcv-${{ version }}.tar.gz
-  sha256: 75ab2586cea8af4b03492a9852adca78d7ee2b43bfd42bf3d5e8f8862d69462a
+  sha256: 2e0cb4765caa0665e40263599e4cc7105d79ada182b8cb2d006220dd50233eff
 
 build:
   number: 0
